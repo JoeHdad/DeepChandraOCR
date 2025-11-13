@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+requests
+python-dotenv
+pillow
+python-multipart
+streamlit
+pytesseract
+chandra-ocr
+
