@@ -92,3 +92,14 @@ deepseek_ocr_app/
       └── hf_client.py   # Hugging Face API client
 ```
 
+DeepChandraOCR Project Technology Stack
+Core Backend: FastAPI + Uvicorn for high-performance API services
+Frontend: Streamlit for user-friendly web interface
+
+AI/OCR Engine: Chandra OCR (primary) with TrOCR, Tesseract fallbacks
+Image Processing: Pillow for image handling and manipulation
+API Integration: Hugging Face Inference API, requests library
+Environment Management: python-dotenv for configuration
+File Upload: python-multipart for secure image uploads
+
+The project uses a microservice architecture with multi-tier fallback strategy to ensure reliable OCR processing of complex documents, forms, tables, and handwriting with high accuracy text extraction.
